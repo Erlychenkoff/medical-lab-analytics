@@ -1,71 +1,65 @@
-Medical Lab Analytics
+# Medical Lab Analytics
 
-A data analytics portfolio project based on the MIMIC-III clinical database.
+**Healthcare Data Analytics Portfolio Project**
 
-Project Overview
+A personal data analytics project based on the MIMIC-III clinical database.
 
-The goal of this project is to explore clinical laboratory data, practice SQL and Python, and develop analytical skills using real-world healthcare data.
+The project focuses on exploring hospital and laboratory data using SQL and Python.
 
-The project covers database design, data loading, data quality assessment, SQL analysis, data processing with Python, and data visualization.
+---
 
-Dataset
+## Project Objectives
+
+- Design and manage a relational database
+- Explore and assess clinical data quality
+- Perform exploratory data analysis using SQL
+- Analyze laboratory tests and hospital admissions
+- Automate data workflows using Python
+- Build an interactive dashboard in Power BI
+
+## Dataset
 
 The project uses four tables from the MIMIC-III database:
 
-PATIENTS — patient demographics.
+| Table | Description |
+|---|---|
+| `PATIENTS` | Patient demographic information |
+| `ADMISSIONS` | Hospital admission records |
+| `D_LABITEMS` | Laboratory test dictionary |
+| `LABEVENTS` | Laboratory test results |
 
-ADMISSIONS — hospital admission records.
+> Original dataset files are not included in this repository.
 
-D_LABITEMS — laboratory test dictionary.
+## Tech Stack
 
-LABEVENTS — laboratory test results.
+- **Database:** PostgreSQL
+- **Query Language:** SQL
+- **Programming Language:** Python
+- **Data Processing:** Pandas
+- **Data Visualization:** Power BI
+- **Version Control:** Git / GitHub
 
-Original dataset files are not included in this repository.
+## Project Structure
 
-Tech Stack
+- `docs/` — documentation, diagrams and screenshots
+- `sql/` — SQL scripts
+- `python/` — Python scripts and notebooks
+- `powerbi/` — Power BI reports
+- `.gitignore` — files excluded from version control
+- `README.md` — project description
 
-PostgreSQL
+## Project Progress
 
-SQL
+- [x] PostgreSQL environment setup
+- [x] Database schema design
+- [x] Data loading into PostgreSQL
+- [x] Initial data quality checks
+- [x] Database indexing
+- [ ] SQL analytical queries
+- [ ] Python data processing and automation
+- [ ] Power BI dashboard
+- [ ] Final documentation
 
-Python
-
-Pandas
-
-Power BI
-
-Git / GitHub
-
-Project Structure
-
-medical-lab-analytics/
-├── docs/
-├── sql/
-├── python/
-├── powerbi/
-├── .gitignore
-└── README.md
-
-Project Progress
-
-PostgreSQL database setup
-
-Database schema design
-
-Data loading into PostgreSQL
-
-Initial data quality checks
-
-Database indexing
-
-SQL analytical queries
-
-Python data processing and automation
-
-Power BI dashboard
-
-Project documentation
-
-Author
+## Author
 
 Personal portfolio project focused on healthcare data analytics.
