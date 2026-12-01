@@ -4,7 +4,7 @@
 
 A personal data analytics project based on the MIMIC-III clinical database.
 
-The project focuses on exploring hospital and laboratory data using SQL and Python.
+The project focuses on exploring hospital and laboratory data using SQL.
 
 ---
 
@@ -14,7 +14,6 @@ The project focuses on exploring hospital and laboratory data using SQL and Pyth
 - Explore and assess clinical data quality
 - Perform exploratory data analysis using SQL
 - Analyze laboratory tests and hospital admissions
-- Automate data workflows using Python
 - Build an interactive dashboard in Power BI
 
 ## Dataset
@@ -34,8 +33,6 @@ The project uses four tables from the MIMIC-III database:
 
 - **Database:** PostgreSQL
 - **Query Language:** SQL
-- **Programming Language:** Python
-- **Data Processing:** Pandas
 - **Data Visualization:** Power BI
 - **Version Control:** Git / GitHub
 
@@ -43,7 +40,6 @@ The project uses four tables from the MIMIC-III database:
 
 - `docs/` — documentation, diagrams and screenshots
 - `sql/` — SQL scripts
-- `python/` — Python scripts and notebooks
 - `powerbi/` — Power BI reports
 - `.gitignore` — files excluded from version control
 - `README.md` — project description
@@ -56,7 +52,6 @@ The project uses four tables from the MIMIC-III database:
 - [x] Initial data quality checks
 - [x] Database indexing
 - [ ] SQL analytical queries
-- [ ] Python data processing and automation
 - [ ] Power BI dashboard
 - [ ] Final documentation
 
