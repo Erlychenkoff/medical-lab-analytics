@@ -51,7 +51,7 @@ The project uses four tables from the MIMIC-III database:
 - [x] Data loading into PostgreSQL
 - [x] Initial data quality checks
 - [x] Database indexing
-- [ ] SQL analytical queries
+- [x] SQL analytical queries
 - [ ] Power BI dashboard
 - [ ] Final documentation
 
